@@ -1,16 +1,29 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# Loan EMI Calculator
 
-Currently, two official plugins are available:
+A responsive Loan EMI Calculator built using React.js and Tailwind CSS that helps users calculate their monthly loan installments, total interest, and total repayment amount.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Calculate monthly EMI based on loan amount, interest rate, and loan tenure.
+- Supports zero-interest loan calculations.
+- Displays monthly EMI, total interest, and total payment.
+- Input validation for accurate calculations.
+- Responsive layout for desktop and mobile devices.
+- Clean UI with a Sage & Forest Green color theme.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the Oxlint configuration
+- React.js
+- JavaScript (ES6+)
+- Tailwind CSS v4
+- CSS
+- Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Author
+
+**Yashasvi Holkar**
+
+- GitHub: [Holkar-Y](https://github.com/Holkar-Y)
+- LinkedIn: [Yashasvi Holkar](https://www.linkedin.com/in/yashasvi-holkar-3b4443303/)
