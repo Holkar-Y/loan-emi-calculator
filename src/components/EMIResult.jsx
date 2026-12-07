@@ -15,7 +15,6 @@ const EMIResult = ({ result }) => {
       {result ? (
         <div className="flex flex-col gap-4">
 
-          {/* Monthly EMI */}
           <div className="bg-primary p-6 rounded-2xl">
             <p className="text-surface/80 text-sm font-medium">
               Monthly EMI
@@ -27,7 +26,6 @@ const EMIResult = ({ result }) => {
             </h2>
           </div>
 
-          {/* Total Interest */}
           <div className="card">
             <p className="text-muted text-sm">Total Interest</p>
             <h2 className="text-heading text-xl font-semibold mt-2">
@@ -37,7 +35,6 @@ const EMIResult = ({ result }) => {
             </h2>
           </div>
 
-          {/* Total Payment */}
           <div className="card">
             <p className="text-muted text-sm">Total Payment</p>
             <h2 className="text-heading text-xl font-semibold mt-2">
