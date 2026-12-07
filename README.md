@@ -1,5 +1,3 @@
-# React + Vite
-
 # Loan EMI Calculator
 
 A responsive Loan EMI Calculator built using React.js and Tailwind CSS that helps users calculate their monthly loan installments, total interest, and total repayment amount.
