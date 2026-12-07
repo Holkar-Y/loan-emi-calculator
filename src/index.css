@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #F5F7F2;
+  --color-surface: #FFFFFF;
+  --color-sage: #E3EBDD;
+  --color-primary: #315C46;
+  --color-primary-hover: #264A37;
+  --color-heading: #1E382C;
+  --color-muted: #68776B;
+  --color-border: #DFE6DC;
+}
+.card{
+    display: flex;
+    flex-direction: column; 
+    background-color: var(--color-background); 
+    padding: 15px; 
+    border-radius: 12px;
+    border: 1px solid var(--color-border);
+}
+.input {
+    margin-top: 8px;
+    width: 100%;
+    background-color: transparent;
+    outline: none;
+    color: var(--color-heading);
+    font-size: 18px;
+    font-weight: 500;
+}
+.input:focus{
+    outline: none;
+}
